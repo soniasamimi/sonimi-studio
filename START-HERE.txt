@@ -1,0 +1,36 @@
+SONIMI STUDIO | December 2026 review build
+NOT DEPLOYED. This is a private review package.
+
+PREVIEW
+1. Extract this ZIP into a new folder (not your existing Git repo yet).
+2. Open index.html with Chrome or Edge. For a more accurate preview, open the folder
+   in VS Code, then run: python -m http.server 8000
+   and visit http://localhost:8000/.
+3. Review the homepage, all eight project pages and the menu at phone/tablet/desktop widths.
+4. The Netlify contact form markup is preserved. It is not connected to Netlify in this
+   offline preview. Do not submit it in a local preview; test it after approved deployment.
+5. Keep your original project backed up. After approval, copy reviewed website files
+   to the existing repo; do not overwrite .git. No production push or deploy has been made.
+
+WHAT CHANGED
+- Existing navy/cream/sand brand, Manrope typography, circular portrait and about/footer styling retained.
+- Featured Eastside Connect website and support service, with approved logo extracted from its existing source.
+- Eight project cards; 3 columns desktop (above 900px), 2 tablet, 1 mobile (600px and below).
+- Actual ESC desktop/mobile client screenshots for Brushline and J.Fencing.
+- Unity Aid and Roselane: supplied Instagram grid screenshots (older examples, not new screenshots).
+- Golden Pencil: provided social post and reel screenshots; website design is not attributed to Sonimi.
+- Hafez: supplied event promotional poster and official uploaded logo; more recent photographic work is welcome.
+- Heidelberg Choral Society: official supplied concert flyer, explicitly credited to the client; no claim of flyer design.
+- Lincoln Dental: actual logo only; no private account data or invented results.
+- Art: an original artwork from your source archive links to the independent art website.
+- Semantic page titles, metadata, image alt text, sitemap, accessible labels, focus and mobile menu.
+- Previous quantitative outcome panels removed: supporting dated analytics were not supplied.
+- Only referenced public website assets included, leaving unused source originals and private ad screenshot out.
+  This ZIP is a deployable static site, not your Git history or a full backup of old assets.
+
+QA
+Static checks passed: all local link/asset destinations, anchor IDs, page H1s, image alt attributes,
+JSON-LD parsing, sitemap page existence and visible form label associations.
+Local browser visual tests could not run: Chromium binary unavailable in the execution environment;
+the cloud browser disallowed opening local file URLs. Check visually before approval.
+All three existing live websites were reviewed in the browser. No site settings were changed.
